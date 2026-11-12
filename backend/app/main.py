@@ -6,7 +6,7 @@ from pydantic import BaseModel
 
 from app.auth import SUPABASE_KEY, SUPABASE_URL, usuario_actual
 from app.db import pool
-from app.routers import productos
+from app.routers import productos, ventas
 
 
 @asynccontextmanager
@@ -18,6 +18,7 @@ async def lifespan(app: FastAPI):
 
 app = FastAPI(title="GestIA", lifespan=lifespan)
 app.include_router(productos.router)
+app.include_router(ventas.router)
 
 
 class Credenciales(BaseModel):
