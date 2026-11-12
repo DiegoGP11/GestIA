@@ -3,6 +3,7 @@ from contextlib import asynccontextmanager
 import httpx
 from fastapi import Depends, FastAPI, HTTPException
 from pydantic import BaseModel
+from app.routers import inventario, productos, ventas
 
 from app.auth import SUPABASE_KEY, SUPABASE_URL, usuario_actual
 from app.db import pool
@@ -18,6 +19,7 @@ async def lifespan(app: FastAPI):
 
 app = FastAPI(title="GestIA", lifespan=lifespan)
 app.include_router(productos.router)
+app.include_router(inventario.router)
 app.include_router(ventas.router)
 
 
