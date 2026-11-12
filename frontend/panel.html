@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GestIA | Mi panel</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body class="app">
+  <header class="app-top">
+    <a class="logo" href="/"><span class="logo-mark">G</span>Gest<b>IA</b></a>
+    <div class="app-user">
+      <span class="chip" id="negocio">...</span>
+      <span class="chip" id="rol"></span>
+      <button class="btn ghost" id="salir">Cerrar sesión</button>
+    </div>
+  </header>
+  <main class="app-main">
+    <h2 id="saludo">Bienvenido</h2>
+    <p class="sub">Resumen de tu negocio, tomado directamente de tu base de datos.</p>
+    <section class="kpis">
+      <article class="kpi"><span>Productos activos</span><b id="k-prod">–</b></article>
+      <article class="kpi"><span>Con stock bajo</span><b id="k-bajo">–</b></article>
+      <article class="kpi"><span>Unidades en stock</span><b id="k-uni">–</b></article>
+    </section>
+    <section class="tabla-wrap">
+      <h3>Inventario</h3>
+      <div class="scroll-x">
+        <table>
+          <thead><tr><th>Código</th><th>Producto</th><th>Categoría</th><th>Unidad</th><th>Precio</th><th>Stock</th><th>Estado</th></tr></thead>
+          <tbody id="filas"><tr><td colspan="7" class="vacio">Cargando...</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <script src="js/api.js"></script>
+  <script src="js/panel.js"></script>
+</body>
+</html>

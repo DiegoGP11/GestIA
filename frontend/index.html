@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GestIA | Gestión inteligente para tu negocio</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body class="landing">
+
+<header class="nav" id="nav">
+  <a class="logo" href="#inicio"><span class="logo-mark">G</span>Gest<b>IA</b></a>
+  <nav class="nav-links">
+    <a href="#beneficios">Beneficios</a>
+    <a href="#asistente">Asistente</a>
+    <a href="#planes">Planes</a>
+  </nav>
+  <div class="nav-actions" id="nav-actions">
+    <button class="btn ghost" data-abrir="dlg-login">Iniciar sesión</button>
+    <button class="btn primary" data-abrir="dlg-registro">Crear cuenta</button>
+  </div>
+</header>
+
+<section class="hero" id="inicio">
+  <div class="orb o1" data-par="0.25"></div>
+  <div class="orb o2" data-par="0.45"></div>
+  <div class="hero-texto">
+    <span class="chip">Hecho para bodegas y comercios</span>
+    <h1>Gest<span class="grad">IA</span></h1>
+    <p class="lead">El sistema integral para tu negocio: inventario, ventas y un asistente con inteligencia artificial que responde con tus propios datos.</p>
+    <div class="hero-cta">
+      <button class="btn primary lg" data-abrir="dlg-registro">Empieza gratis</button>
+      <a class="btn ghost lg" href="#beneficios">Ver beneficios</a>
+    </div>
+  </div>
+
+  <div class="escena">
+    <div class="pantalla" id="pantalla">
+      <div class="p-barra"><i></i><i></i><i></i></div>
+      <div class="p-kpis">
+        <div class="p-kpi"><span>Ventas de hoy</span><b>S/ 1,240</b></div>
+        <div class="p-kpi"><span>Productos con stock bajo</span><b>4</b></div>
+        <div class="p-kpi"><span>Productos activos</span><b>128</b></div>
+      </div>
+      <div class="p-grid">
+        <div class="p-chart">
+          <i style="height:35%"></i><i style="height:55%"></i><i style="height:42%"></i>
+          <i style="height:70%"></i><i style="height:60%"></i><i style="height:85%"></i><i style="height:75%"></i>
+        </div>
+        <div class="p-chat">
+          <div class="burbuja yo">¿Cuánta gaseosa grande me queda?</div>
+          <div class="burbuja bot">Te quedan 18 unidades. Conviene reponer pronto.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" id="beneficios">
+  <span class="chip">Beneficios</span>
+  <h2>Todo tu negocio en un solo lugar</h2>
+  <p class="intro">Deja el cuaderno y las hojas sueltas. GestIA ordena tu inventario y tus ventas, y te ayuda a decidir.</p>
+  <div class="grid3">
+    <article class="card tilt rev"><div class="ico">📦</div><h3>Inventario siempre al día</h3><p>El stock se calcula desde cada entrada y salida, así que nunca queda desfasado.</p></article>
+    <article class="card tilt rev" style="--d:.1s"><div class="ico">🧾</div><h3>Ventas rápidas</h3><p>Registra una venta y el sistema descuenta el stock automáticamente.</p></article>
+    <article class="card tilt rev" style="--d:.2s"><div class="ico">🤖</div><h3>Asistente con IA</h3><p>Pregunta en tu propio lenguaje y recibe respuestas con los datos de tu tienda.</p></article>
+    <article class="card tilt rev"><div class="ico">📊</div><h3>Carga desde Excel</h3><p>Importa tu catálogo en minutos, sin escribir producto por producto.</p></article>
+    <article class="card tilt rev" style="--d:.1s"><div class="ico">📈</div><h3>Predicciones de reposición</h3><p>Anticipa qué comprar y cuánto, a partir de tu historial de ventas.</p></article>
+    <article class="card tilt rev" style="--d:.2s"><div class="ico">🔒</div><h3>Datos separados y seguros</h3><p>Cada negocio ve únicamente su información. Nada se cruza entre tiendas.</p></article>
+  </div>
+</section>
+
+<section class="seccion" id="asistente">
+  <div class="dos">
+    <div>
+      <span class="chip">Asistente GestIA</span>
+      <h2>Pregúntale a tu negocio</h2>
+      <p class="intro">Tu asistente entiende la jerga de la bodega y consulta tu información real para responderte al instante.</p>
+      <ul class="lista-check">
+        <li>Stock de cualquier producto</li>
+        <li>Ventas del día y de la semana</li>
+        <li>Productos por reponer</li>
+        <li>Recomendaciones basadas en tu historial</li>
+      </ul>
+    </div>
+    <div class="chat-demo rev">
+      <div class="burbuja yo">¿Qué productos están bajo el mínimo?</div>
+      <div class="burbuja bot">Tienes 2: aceite 1L y gaseosa grande 3L.</div>
+      <div class="burbuja yo">¿Cuánto vendí hoy?</div>
+      <div class="burbuja bot">Hoy llevas S/ 1,240 en 37 ventas.</div>
+      <small class="suave">Ejemplo ilustrativo</small>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" id="planes">
+  <span class="chip">Planes</span>
+  <h2>Elige cómo crecer</h2>
+  <p class="intro">Haz clic en un plan para ver todo lo que incluye.</p>
+  <div class="planes">
+    <button class="card plan tilt rev" data-plan="inicio">
+      <h3>Inicio</h3><div class="precio">S/ 0</div><div class="per">para empezar</div><div class="mas">Ver detalle →</div>
+    </button>
+    <button class="card plan destacado tilt rev" style="--d:.1s" data-plan="negocio">
+      <span class="tag">Más elegido</span>
+      <h3>Negocio</h3><div class="precio">S/ 39</div><div class="per">al mes</div><div class="mas">Ver detalle →</div>
+    </button>
+    <button class="card plan tilt rev" style="--d:.2s" data-plan="pro">
+      <h3>Pro</h3><div class="precio">S/ 89</div><div class="per">al mes</div><div class="mas">Ver detalle →</div>
+    </button>
+  </div>
+</section>
+
+<footer class="pie">© GestIA · Sistema integral de gestión para MYPEs con inteligencia artificial</footer>
+
+<dialog id="dlg-login">
+  <div class="dlg">
+    <button class="cerrar" data-cerrar aria-label="Cerrar">×</button>
+    <h3>Iniciar sesión</h3>
+    <p class="sub">Entra a tu negocio</p>
+    <form id="form-login">
+      <label>Correo<input type="email" id="l-email" required autocomplete="username"></label>
+      <label>Clave<input type="password" id="l-pass" required autocomplete="current-password"></label>
+      <button class="btn primary full" type="submit">Ingresar</button>
+      <p class="mensaje" id="msg-login"></p>
+    </form>
+    <p class="cambio">¿No tienes cuenta? <a data-abrir="dlg-registro">Créala</a></p>
+  </div>
+</dialog>
+
+<dialog id="dlg-registro">
+  <div class="dlg">
+    <button class="cerrar" data-cerrar aria-label="Cerrar">×</button>
+    <h3>Crear cuenta</h3>
+    <p class="sub">Registra tu negocio en un minuto</p>
+    <form id="form-registro">
+      <label>Nombre de tu negocio<input type="text" id="r-negocio" required minlength="2" maxlength="80"></label>
+      <label>Correo<input type="email" id="r-email" required autocomplete="username"></label>
+      <label>Clave (mínimo 6 caracteres)<input type="password" id="r-pass" required minlength="6" autocomplete="new-password"></label>
+      <button class="btn primary full" type="submit">Crear mi cuenta</button>
+      <p class="mensaje" id="msg-registro"></p>
+    </form>
+    <p class="cambio">¿Ya tienes cuenta? <a data-abrir="dlg-login">Inicia sesión</a></p>
+  </div>
+</dialog>
+
+<dialog id="dlg-plan">
+  <div class="dlg">
+    <button class="cerrar" data-cerrar aria-label="Cerrar">×</button>
+    <h3 id="plan-nombre"></h3>
+    <p class="sub"><span id="plan-precio"></span> <span id="plan-per"></span></p>
+    <ul class="lista-check" id="plan-items"></ul>
+    <button class="btn primary full" data-abrir="dlg-registro" style="margin-top:1.4rem">Crear cuenta con este plan</button>
+    <p class="cambio">Precios y planes de ejemplo para la demostración.</p>
+  </div>
+</dialog>
+
+<script src="js/api.js"></script>
+<script src="js/landing.js"></script>
+</body>
+</html>
