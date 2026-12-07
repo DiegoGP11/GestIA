@@ -31,8 +31,6 @@ Usuario (web HTML, CSS y JS) --> API FastAPI --> Supabase (PostgreSQL)
                            |- Pronóstico (modelo guardado en PKL)
 ```
 
-No se usa RAG: los datos del negocio son estructurados y se consultan directamente con SQL.
-
 ## Tecnologías
 
 | Capa | Herramienta |
@@ -69,7 +67,7 @@ gestia/
    .venv\Scripts\activate
    pip install -r requirements.txt
    ```
-5. Carga inicial de datos de un negocio:
+5. Carga inicial de datos de un negocio (la realiza el propietario de la plataforma):
    ```
    python -m app.ingesta.cargar_excel "ruta\al\archivo.xlsx"
    ```
